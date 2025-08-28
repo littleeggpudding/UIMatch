@@ -1,0 +1,13 @@
+{
+    "/root/WindowScene[0]/Stack/Column[0]": "[0,126][1216,2688]",
+    "/root/WindowScene[0]/Stack/Column[1]": "[0,126][1216,2688]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/Column": "[0,127][1216,2688]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/Stack/Column": "[0,2584][1216,2688]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[0]": "[0,127][1216,2688]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Stack": "[114,127][1102,2688]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[0]/Column/Image": "[569,750][647,828]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[0]/Text": "[459,854][757,945]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[1]/Column/Image": "[413,1136][803,1526]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[1]/Column/Text": "[422,1552][794,1614]",
+    "/root/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[2]/Text": "[153,1860][1063,1928]"
+}

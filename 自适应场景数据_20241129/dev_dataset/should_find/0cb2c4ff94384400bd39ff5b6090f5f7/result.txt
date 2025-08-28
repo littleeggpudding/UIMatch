@@ -1,0 +1,1 @@
+/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[2]/Row/Row/Image

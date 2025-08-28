@@ -1,0 +1,118 @@
+{
+    "1": {
+        "bounds": "[39,140][195,296]",
+        "xpath": "/root/root/Row/Navigation/NavBar/TitleBar/BackButton"
+    },
+    "2": {
+        "bounds": "[208,178][469,257]",
+        "xpath": "/root/root/Row/Navigation/NavBar/TitleBar/Text"
+    },
+    "3": {
+        "bounds": "[75,352][231,456]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[0]/Row/Row/Image"
+    },
+    "4": {
+        "bounds": "[257,364][388,443]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[0]/Row/Row/Text"
+    },
+    "5": {
+        "bounds": "[931,372][1088,435]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[0]/Row/Text"
+    },
+    "6": {
+        "bounds": "[1114,378][1140,430]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[0]/Row/Image"
+    },
+    "7": {
+        "bounds": "[75,549][231,653]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[1]/Row/Row/Image"
+    },
+    "8": {
+        "bounds": "[257,561][388,640]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[1]/Row/Row/Text"
+    },
+    "9": {
+        "bounds": "[931,569][1088,632]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[1]/Row/Text"
+    },
+    "10": {
+        "bounds": "[1114,575][1140,627]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[1]/Row/Image"
+    },
+    "11": {
+        "bounds": "[75,746][231,850]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[2]/Row/Row/Image"
+    },
+    "12": {
+        "bounds": "[257,758][453,837]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[2]/Row/Row/Text"
+    },
+    "13": {
+        "bounds": "[931,766][1088,829]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[2]/Row/Text"
+    },
+    "14": {
+        "bounds": "[1114,772][1140,824]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[2]/Row/Image"
+    },
+    "15": {
+        "bounds": "[75,942][231,1046]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[3]/Row/Row/Image"
+    },
+    "16": {
+        "bounds": "[257,955][518,1034]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[3]/Row/Row/Text"
+    },
+    "17": {
+        "bounds": "[1114,968][1140,1020]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[3]/Row/Image"
+    },
+    "18": {
+        "bounds": "[75,1139][231,1243]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[4]/Row/Row/Image"
+    },
+    "19": {
+        "bounds": "[257,1152][518,1231]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[4]/Row/Row/Text"
+    },
+    "20": {
+        "bounds": "[1114,1165][1140,1217]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[4]/Row/Image"
+    },
+    "21": {
+        "bounds": "[75,1336][231,1440]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[5]/Row/Row/Image"
+    },
+    "22": {
+        "bounds": "[257,1349][388,1428]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[5]/Row/Row/Text"
+    },
+    "23": {
+        "bounds": "[1114,1362][1140,1414]",
+        "xpath": "/root/root/Row/Navigation/NavBar/NavBarContent/Column/List/ListItem[5]/Row/Image"
+    },
+    "24": {
+        "bounds": "[0,0][19,19]",
+        "xpath": "/root/WindowScene[0]/Column"
+    },
+    "25": {
+        "bounds": "[39,43][137,102]",
+        "xpath": "/root/WindowScene[1]/Stack/Stack/RelativeContainer/__Common__[0]/Row/Stack/Stack/Row/__Common__[1]/Stack/__Common__/Row/Row/Column/__Common__/Text"
+    },
+    "26": {
+        "bounds": "[1059,47][1152,99]",
+        "xpath": "/root/WindowScene[1]/Stack/Stack/RelativeContainer/__Common__[1]/Row/Stack/Stack/Row/__Common__[0]/Stack/__Common__/Row/Row/Row/Stack/Image"
+    },
+    "27": {
+        "bounds": "[1054,47][1147,99]",
+        "xpath": "/root/WindowScene[1]/Stack/Stack/RelativeContainer/__Common__[1]/Row/Stack/Stack/Row/__Common__[0]/Stack/__Common__/Row/Row/Row/Stack/Text"
+    },
+    "28": {
+        "bounds": "[1152,47][1177,99]",
+        "xpath": "/root/WindowScene[1]/Stack/Stack/RelativeContainer/__Common__[1]/Row/Stack/Stack/Row/__Common__[0]/Stack/__Common__/Row/Row/Row/Image"
+    },
+    "29": {
+        "bounds": "[986,47][1052,99]",
+        "xpath": "/root/WindowScene[1]/Stack/Stack/RelativeContainer/__Common__[1]/Row/Stack/Stack/Row/__Common__[1]/Stack/__Common__/Row/Row/Row/Stack/Image[0]"
+    }
+}

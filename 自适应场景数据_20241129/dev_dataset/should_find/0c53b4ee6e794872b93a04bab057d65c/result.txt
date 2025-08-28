@@ -1,0 +1,1 @@
+/WindowScene[0]/Stack/Column[2]/EffectComponent/Stack/__Common__/Column/__Common__/Stack/__Common__/Stack/Stack[1]/Column/Column/UIExtensionComponent/Column/Column[2]

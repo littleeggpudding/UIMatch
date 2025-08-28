@@ -1,0 +1,1 @@
+/root/Navigation/NavBar/NavBarContent/Stack/Tabs/Swiper/TabContent/Navigation/NavBar/NavBarContent/Column/Scroll/Column/Column[0]/List/ListItem[0]/Column/Column/Row/Row/Column/Text
